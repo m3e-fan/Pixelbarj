@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">iOS Status Bar</string>
+    <string name="service_desc">Desenha uma barra de status personalizada sobre a original.</string>
+</resources> 
